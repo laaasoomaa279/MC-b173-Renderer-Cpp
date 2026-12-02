@@ -25,10 +25,15 @@ This Module is an isolated and closed module, it doesn't contain **window creati
 * ANYTHING RELATED TO PLATFORM/STORAGE/PHYSICS/WORLDSIM/.. AND DOESN'T HELP IN RENDERER-ONLY FEATURES
 
 ## 2. Verification & Screenshots
+### How it looks with Assets
+![How it looks with Assets](Screenshots/real_mc_render.bmp)
 
+### How it looks (default generated assets)
+| Daytime Render | Night AO Render |
+| :---: | :---: |
 | ![Daytime Render](Screenshots/render_day.bmp) | ![Night AO Render](Screenshots/render_night_ao.bmp) |
 | ![Weather Render](Screenshots/render_weather.bmp) | ![HUD and Text Render](Screenshots/render_hud.bmp) |
-| ![How it looks with Assets](Screenshots/real_mc_render.bmp) |
+
 
 > **NOTE:** This project is an independent "clean-room" reconstruction and does not include any copyrighted assets belonging to Mojang Studios or Microsoft
 
