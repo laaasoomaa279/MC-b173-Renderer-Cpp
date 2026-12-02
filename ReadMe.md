@@ -26,13 +26,12 @@ This Module is an isolated and closed module, it doesn't contain **window creati
 
 ## 2. Verification & Screenshots
 
-| High-Res Daytime Horizon & Biome Tints (`test_inspect.exe`) | Smooth Lighting & Ambient Occlusion Night Pass (`test_inspect.exe`) |
 | :---: | :---: |
-| ![Daytime Render](Screenshots/pic1.png) | ![Night AO Render](Screenshots/pic2.png) |
-
-| Weather Curtains & Heightmap Clipping (`test_inspect.exe`) | Batched 2D HUD, 3D Block Icons & Text (`test_inspect.exe`) |
+| ![Daytime Render](Screenshots/render_day.bmp) | ![Night AO Render](Screenshots/render_night_ao.bmp) |
 | :---: | :---: |
-| ![Weather Render](Screenshots/pic3.png) | ![HUD and Text Render](Screenshots/pic4.png) |
+| ![Weather Render](Screenshots/render_weather.bmp) | ![HUD and Text Render](Screenshots/render_hud.bmp) |
+| :---: |
+| ![How it looks with Assets](Screenshots/real_mc_render.bmp) |
 
 > **NOTE:** This project is an independent "clean-room" reconstruction and does not include any copyrighted assets belonging to Mojang Studios or Microsoft
 
